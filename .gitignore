@@ -1,0 +1,13 @@
+# Credenciais locais
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Backups financeiros
+*.json
+backup*.json
+meu-patrimonio-backup.json
